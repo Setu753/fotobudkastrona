@@ -197,6 +197,14 @@
           <h3>APARAT INSTAX</h3>
           <span class="more-btn">ZOBACZ WIĘCEJ</span>
         </div>
+        <div class="card" onclick="openModal('m-magnesy')">
+          <div
+            class="card-img"
+            style="background-image: url(&quot;media/magnesyy.png&quot;)"
+          ></div>
+          <h3>MAGNESY</h3>
+          <span class="more-btn">ZOBACZ WIĘCEJ</span>
+        </div>
       </div>
     </section>
 
@@ -561,6 +569,60 @@
       </div>
     </div>
 
+    <div id="m-magnesy" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('m-magnesy')">&times;</span>
+        <div class="modal-flex">
+          <div class="modal-image"><img src="media/magnesyyy.png" /></div>
+          <div class="modal-info">
+            <h2>MAGNESY</h2>
+            <p>
+              Zdjęcia na magnesie to jedna z najnowszych atrakcji na ślubach.
+              Od tej pory lodówki nabierają nowego, lepszego wymiaru.
+            </p>
+            <button class="expand-btn" onclick="toggleDetails('det-magnesy')">
+              WIĘCEJ SZCZEGÓŁÓW <i class="fas fa-chevron-down"></i>
+            </button>
+            <div id="det-magnesy" class="extra-content">
+              <div class="long-description">
+                <h3>Magnesy na żywo</h3>
+                <p>
+                  Magnesy na żywo to atrakcja, która pozwala Waszym gościom
+                  zabrać ze sobą kawałek wspomnień z Waszego wyjątkowego dnia.
+                  Wykonujemy zdjęcia podczas przyjęcia, a następnie na miejscu
+                  tworzymy z nich personalizowane magnesy, które goście mogą
+                  od razu zabrać do domu.
+                </p>
+                <ul>
+                  <li>Możliwość połączenia z fotobudką</li>
+                  <li>Pakiety z limitem magnesów lub bez limitu</li>
+                  <li>Wszystkie zdjęcia wysłane przez transfer</li>
+                  <li>Magnes o wielkości 50 × 50 mm</li>
+                </ul>
+                <h3>Magnesy z logo</h3>
+                <p>
+                  Szukacie oryginalnego pomysłu na upominki dla gości,
+                  podziękowania lub wyjątkowy gadżet reklamowy? Personalizowane
+                  magnesy to doskonały sposób, aby zamienić dowolną grafikę w
+                  małą, wyjątkową pamiątkę!
+                </p>
+                <p>
+                  Tworzymy magnesy według indywidualnego projektu – może znaleźć
+                  się na nich logo firmy, dowolna grafika, zdjęcie, imiona i data
+                  uroczystości, a także specjalne podziękowania dla gości.
+                  Ogranicza Was tylko wyobraźnia!
+                </p>
+                <ul>
+                  <li>Pełna personalizacja – własne logo, grafika, zdjęcie lub napis</li>
+                  <li>Indywidualny projekt dopasowany do charakteru wydarzenia</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <section class="reviews-section">
       <h2 class="section-title">OPINIE NASZYCH GOŚCI</h2>
       <div class="reviews-container">
@@ -824,6 +886,14 @@
                     value="Instax"
                   />
                   Aparat Instax</label
+                >
+                <label
+                  ><input
+                    type="checkbox"
+                    name="atrakcja_checkbox"
+                    value="Magnesy"
+                  />
+                  Magnesy</label
                 >
               </div>
             </div>
