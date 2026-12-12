@@ -4,20 +4,38 @@
     <meta charset="UTF-8" />
     <link rel="icon" href="media/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Fotobudka Gniezno | Atrakcje na Eventy i Wesela Wielkopolska | Flash-Zone
-    </title>
-    <meta
-      name="description"
-      content="Flash-Zone z Gniezna oferuje Fotobudkę 360, Retro, Ciężki Dym i Fontanny Iskier na eventy firmowe, wesela i urodziny."
-    />
+    <link rel="preload" as="image" href="media/baner.jpg" />
+    <link rel="canonical" href="https://flash-zone.pl/" />
+    <meta name="theme-color" content="#f4f1ec" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:site_name" content="Flash-Zone" />
+    <meta property="og:title" content="Fotobudka i atrakcje na wesele w Gnie&#378;nie | Flash-Zone" />
+    <meta property="og:description" content="Fotobudki, magnesy na &#380;ywo i atrakcje na wesela oraz eventy w Gnie&#378;nie i Wielkopolsce." />
+    <meta property="og:url" content="https://flash-zone.pl/" />
+    <meta property="og:image" content="https://flash-zone.pl/media/baner.jpg" />
+    <meta property="og:image:alt" content="Oferta atrakcji Flash-Zone na wesela i eventy" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Fotobudka i atrakcje na wesele w Gnie&#378;nie | Flash-Zone" />
+    <meta name="twitter:description" content="Fotobudki, magnesy na &#380;ywo i atrakcje na wesela oraz eventy w Gnie&#378;nie i Wielkopolsce." />
+    <meta name="twitter:image" content="https://flash-zone.pl/media/baner.jpg" />
+    <title>Fotobudka i atrakcje na wesele w Gnie&#378;nie | Flash-Zone</title>
+    <meta name="description" content="Wynajem fotobudki retro, klasycznej i 360, magnesy na &#380;ywo, ci&#281;&#380;ki dym i fontanny iskier na wesela oraz eventy w Gnie&#378;nie i Wielkopolsce." />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
+        "@id": "https://flash-zone.pl/#localbusiness",
         "name": "Flash-Zone",
+        "description": "Fotobudki, magnesy na \u017cywo i atrakcje na wesela oraz eventy w Gnie\u017anie i Wielkopolsce.",
         "url": "https://flash-zone.pl",
         "image": "https://flash-zone.pl/media/logo.png",
+        "sameAs": [
+          "https://www.facebook.com/profile.php?id=61556558682813",
+          "https://www.instagram.com/flashzone_event",
+          "https://www.tiktok.com/@flashzone_event",
+          "https://www.youtube.com/@FlashZoneEvent"
+        ],
         "telephone": "+48573670563",
         "address": {
           "@type": "PostalAddress",
@@ -35,12 +53,10 @@
       {
         "@context": "https://schema.org",
         "@type": "Service",
-        "name": "Fotobudka na wesela i eventy",
+        "name": "Fotobudki i atrakcje na wesela oraz eventy",
+        "description": "Wynajem fotobudek i atrakcji eventowych w Gnie\u017anie oraz Wielkopolsce.",
         "provider": {
-          "@type": "LocalBusiness",
-          "name": "Flash-Zone",
-          "url": "https://flash-zone.pl",
-          "telephone": "+48573670563"
+          "@id": "https://flash-zone.pl/#localbusiness"
         },
         "areaServed": {
           "@type": "AdministrativeArea",
@@ -49,9 +65,14 @@
         "serviceType": [
           "Fotobudka 360",
           "Fotobudka Retro",
+          "Fotobudka klasyczna",
+          "Magnesy na \u017cywo",
+          "Personalizowane magnesy z logo",
           "Fotobudka na wesele",
-          "Ciężki dym na pierwszy taniec",
+          "Ci\u0119\u017cki dym na pierwszy taniec",
           "Fontanny iskier",
+          "Telefon \u017cycze\u0144",
+          "Aparat Instax",
           "Atrakcje na eventy"
         ]
       }
@@ -212,7 +233,7 @@
       <div class="modal-content">
         <span class="close" onclick="closeModal('m-retro')">&times;</span>
         <div class="modal-flex">
-          <div class="modal-image"><img src="media/retro.jpg" /></div>
+          <div class="modal-image"><img src="media/retro.jpg" alt="Drewniana fotobudka retro Flash-Zone" loading="lazy" /></div>
           <div class="modal-info">
             <h2>FOTOBUDKA DREWNIANA</h2>
             <p>
@@ -262,7 +283,7 @@
       <div class="modal-content">
         <span class="close" onclick="closeModal('m-klasyczna')">&times;</span>
         <div class="modal-flex">
-          <div class="modal-image"><img src="media/klasyczna.jpg" /></div>
+          <div class="modal-image"><img src="media/klasyczna.jpg" alt="Klasyczna fotobudka na wesele" loading="lazy" /></div>
           <div class="modal-info">
             <h2>FOTOBUDKA KLASYCZNA</h2>
             <p>
@@ -309,7 +330,7 @@
       <div class="modal-content">
         <span class="close" onclick="closeModal('m-360')">&times;</span>
         <div class="modal-flex">
-          <div class="modal-image"><img src="media/360.jpg" /></div>
+          <div class="modal-image"><img src="media/360.jpg" alt="Fotobudka 360 i overhead Flash-Zone" loading="lazy" /></div>
           <div class="modal-info">
             <h2>FOTOBUDKA 360 / OVERHEAD</h2>
             <p>
@@ -356,7 +377,7 @@
       <div class="modal-content">
         <span class="close" onclick="closeModal('m-dym')">&times;</span>
         <div class="modal-flex">
-          <div class="modal-image"><img src="media/dym.jpg" /></div>
+          <div class="modal-image"><img src="media/dym.jpg" alt="Ci&#281;&#380;ki dym na pierwszy taniec" loading="lazy" /></div>
           <div class="modal-info">
             <h2>CIĘŻKI DYM</h2>
             <p>
@@ -386,7 +407,7 @@
         <span class="close" onclick="closeModal('m-iskry')">&times;</span>
         <div class="modal-flex">
           <div class="modal-image">
-            <img src="galeria/wiatraki.jpg" />
+            <img src="galeria/wiatraki.jpg" alt="Wiatraki i fontanny iskier na przyj&#281;ciu" loading="lazy" />
           </div>
           <div class="modal-info">
             <h2>WIATRAKI I FONTANNY ISKIER</h2>
@@ -420,7 +441,7 @@
         <span class="close" onclick="closeModal('m-wystrzaly')">&times;</span>
         <div class="modal-flex">
           <div class="modal-image">
-            <img src="media/wystrzaly.jpg" />
+            <img src="media/wystrzaly.jpg" alt="Kolorowe wystrza&#322;y dymne" loading="lazy" />
           </div>
           <div class="modal-info">
             <h2>KOLOROWE WYSTRZAŁY</h2>
@@ -453,7 +474,7 @@
         <span class="close" onclick="closeModal('m-balony')">&times;</span>
         <div class="modal-flex">
           <div class="modal-image">
-            <img src="media/wystrzalowebalony.jpg" />
+            <img src="media/wystrzalowebalony.jpg" alt="Balony wystrzalowe na wesele" loading="lazy" />
           </div>
           <div class="modal-info">
             <h2>WYSTRZAŁOWE BALONY</h2>
@@ -484,7 +505,7 @@
       <div class="modal-content">
         <span class="close" onclick="closeModal('m-banki')">&times;</span>
         <div class="modal-flex">
-          <div class="modal-image"><img src="media/banzkizdymem.jpg" /></div>
+          <div class="modal-image"><img src="media/banzkizdymem.jpg" alt="Ba&#324;ki mydlane z dymem" loading="lazy" /></div>
           <div class="modal-info">
             <h2>BAŃKI MYDLANE Z DYMEM</h2>
             <p>
@@ -514,7 +535,7 @@
       <div class="modal-content">
         <span class="close" onclick="closeModal('m-telefon')">&times;</span>
         <div class="modal-flex">
-          <div class="modal-image"><img src="media/telefonmodal.jpg" /></div>
+          <div class="modal-image"><img src="media/telefonmodal.jpg" alt="Telefon &#380;ycze&#324;" loading="lazy" /></div>
           <div class="modal-info">
             <h2>TELEFON ŻYCZEŃ</h2>
             <p>
@@ -544,7 +565,7 @@
       <div class="modal-content">
         <span class="close" onclick="closeModal('m-instax')">&times;</span>
         <div class="modal-flex">
-          <div class="modal-image"><img src="media/instax.jpg" /></div>
+          <div class="modal-image"><img src="media/instax.jpg" alt="Aparat Instax do zdj&#281;&#263; na przyj&#281;ciu" loading="lazy" /></div>
           <div class="modal-info">
             <h2>APARAT INSTAX</h2>
             <p>
@@ -573,7 +594,7 @@
       <div class="modal-content">
         <span class="close" onclick="closeModal('m-magnesy')">&times;</span>
         <div class="modal-flex">
-          <div class="modal-image"><img src="media/magnesyyy.png" /></div>
+          <div class="modal-image"><img src="media/magnesyyy.png" alt="Personalizowane magnesy ze zdj&#281;&#263;" loading="lazy" /></div>
           <div class="modal-info">
             <h2>MAGNESY</h2>
             <p>
@@ -934,7 +955,7 @@
         >
           <i
             class="fas fa-check-circle"
-            style="font-size: 3.5rem; color: #d4af37; margin-bottom: 20px"
+            style="font-size: 3.5rem; color: var(--gold); margin-bottom: 20px"
           ></i>
           <h2>DZIĘKUJEMY!⚡</h2>
           <p>
@@ -956,7 +977,7 @@
         "
       >
         <div class="contact-item">
-          <i class="fas fa-phone-alt" style="color: #d4af37"></i>
+          <i class="fas fa-phone-alt" style="color: var(--gold)"></i>
           <p>
             <a
               href="tel:+48573670563"
@@ -966,7 +987,7 @@
           </p>
         </div>
         <div class="contact-item">
-          <i class="fas fa-envelope" style="color: #d4af37"></i>
+          <i class="fas fa-envelope" style="color: var(--gold)"></i>
           <p>
             <a
               href="mailto:kontakt@flash-zone.pl"
@@ -984,25 +1005,25 @@
           <a
             href="https://www.facebook.com/profile.php?id=61556558682813"
             target="_blank"
-            style="font-size: 1.5rem; color: #4a3728"
+            style="font-size: 1.5rem; color: var(--ink)"
             ><i class="fab fa-facebook-f"></i
           ></a>
           <a
             href="https://www.instagram.com/flashzone_event"
             target="_blank"
-            style="font-size: 1.5rem; color: #4a3728"
+            style="font-size: 1.5rem; color: var(--ink)"
             ><i class="fab fa-instagram"></i
           ></a>
           <a
             href="https://www.tiktok.com/@flashzone_event"
             target="_blank"
-            style="font-size: 1.5rem; color: #4a3728"
+            style="font-size: 1.5rem; color: var(--ink)"
             ><i class="fab fa-tiktok"></i
           ></a>
           <a
             href="https://wa.me/48573670563"
             target="_blank"
-            style="font-size: 1.5rem; color: #4a3728"
+            style="font-size: 1.5rem; color: var(--ink)"
             ><i class="fab fa-whatsapp"></i
           ></a>
                       <a href="https://www.youtube.com/@FlashZoneEvent" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
@@ -1016,13 +1037,55 @@
       <p>
         <a
           href="polityka-prywatnosci.html"
-          style="color: #d4af37; text-decoration: none"
+          style="color: var(--gold); text-decoration: none"
           >Polityka Prywatności</a
         >
       </p>
     </footer>
 
     <script>
+      const progressBar = document.createElement("div");
+      progressBar.id = "scrollProgress";
+      progressBar.setAttribute("aria-hidden", "true");
+      document.body.appendChild(progressBar);
+
+      let scrollTicking = false;
+      function updateScrollProgress() {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
+        progressBar.style.transform = `scaleX(${progress})`;
+        scrollTicking = false;
+      }
+      window.addEventListener("scroll", () => {
+        if (!scrollTicking) {
+          window.requestAnimationFrame(updateScrollProgress);
+          scrollTicking = true;
+        }
+      }, { passive: true });
+      updateScrollProgress();
+
+      const revealItems = document.querySelectorAll(
+        ".services .section-title, .services .card, .reviews-section .section-title, .google-cta-box, .about-container, .contact .section-title, .contact-container, .contact-details, footer"
+      );
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
+        revealItems.forEach((item) => item.classList.add("is-visible"));
+      } else {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+
+        revealItems.forEach((item, index) => {
+          item.classList.add("scroll-reveal");
+          item.style.setProperty("--reveal-delay", `${(index % 4) * 65}ms`);
+          revealObserver.observe(item);
+        });
+      }
+
       function openModal(id) {
         document.getElementById(id).style.display = "block";
       }
