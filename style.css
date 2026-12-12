@@ -315,7 +315,7 @@ footer { padding: 40px; text-align: center; background: #2b211a; color: #8b7a6d;
     display: flex;
     gap: 30px;
     /* 50 sekund to idealne tempo dla 12 kart (6 oryginałów + 6 kopii) */
-    animation: scrollReviews 50s linear infinite;
+    animation: scrollReviews 65s linear infinite;
     padding: 20px 0;
 }
 
@@ -791,3 +791,18 @@ html::-webkit-scrollbar-thumb:hover { background: #98866c; }
 .contact .section-title { color: var(--ink); }
 .contact-details { color: var(--ink-soft); }
 .scroll-reveal { transform: translateY(18px); transition-duration: .8s; }
+
+/* Opinie przesuwają się również przy aktywnym wskaźniku myszy. */
+.reviews-track { width: max-content; }
+.reviews-track:hover { animation-play-state: running; }
+.reviews-track:focus-within { animation-play-state: running; }
+
+@media (prefers-reduced-motion: reduce) {
+    .reviews-track {
+        animation-name: scrollReviews !important;
+        animation-duration: 65s !important;
+        animation-timing-function: linear !important;
+        animation-iteration-count: infinite !important;
+        animation-play-state: running !important;
+    }
+}
